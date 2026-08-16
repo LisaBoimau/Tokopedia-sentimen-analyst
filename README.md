@@ -38,8 +38,7 @@ Dalam platform e-commerce, ulasan pengguna sangat penting untuk memahami kepuasa
 ## 📂 Struktur Repositori
 
 ```text
-├── Coding_UASML.py                       # Script utama preprocessing, training & evaluasi
-├── tokopedia_reviews_dirty_20.000.csv    # Dataset ulasan Tokopedia (20.000 baris)
-├── Laporan UAS.pdf                       # Dokumentasi laporan analisis & hasil eksperimen
-├── requirements.txt                      # Daftar dependensi library Python
-└── README.md                             # Dokumentasi proyek
+├── Coding_UASML.py                       
+├── tokopedia_reviews_dirty_20.000.csv    
+├── Laporan UAS.pdf                                             
+└── README.md                             
